@@ -1,0 +1,45 @@
+.max{
+    width: 1440px;
+    height: 1024px;
+    background: #FFFFFF;
+}
+.disco{
+    width: 1160px;
+    height: 833px;
+    border-radius: 40px;
+    background: #343C56;
+    margin: 58px 140px 133px;
+    padding: 23px;
+    display: flex;
+    gap: 65px;
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
+.dive{
+    width: 195px;
+    height: 35px;
+    border-radius: 30px;
+    background: #FF0101;
+    margin: 23px ;
+    text-align: center;
+}
+.p1{
+    width: 110px;
+    height: 12px;
+    color: #FFFFFF;
+}
+.fps{
+    width: 400px;
+    height: 200px;
+}
+.Fps{
+    width: 400px;
+    height: 200px;
+}
+.FPs{
+    width: 120px;
+    height: 120px;
+}
+.dav{
+    
+}
